@@ -1,28 +1,42 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "29/11/2026, 3:54:00 am",
+  "updatedAt": "29/11/2026, 9:02:41 am",
   "total_matches": 40,
-  "live_matches": 0,
-  "upcoming_matches": 40,
+  "live_matches": 1,
+  "upcoming_matches": 39,
   "matches": [
     {
       "category": "Cricket",
-      "title": "Brisbane Heat Women vs Perth Scorchers Women",
-      "tournament": "Women's Big Bash League, 2026",
+      "title": "Perth Scorchers Women Vs Brisbane Heat Women",
+      "tournament": null,
       "match_id": "4250425",
-      "status": "UPCOMING",
-      "startTime": "06:30:00 AM 29-11-2026",
+      "status": "LIVE",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4250425_53125_BH-W_PS-W_fc-web_1793352701220.jpg",
-      "language": null,
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
@@ -120,44 +134,6 @@
       "auto_streams": null
     },
     {
-      "category": "Football",
-      "title": "Swansea City A.F.C. vs Cardiff City",
-      "tournament": "EFL Championship 2026-27",
-      "match_id": "4250019",
-      "status": "UPCOMING",
-      "startTime": "05:30:00 PM 29-11-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250019_52993_SWA_CAR_fc-web.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
-      "category": "Football",
-      "title": "Valencia CF vs CA Osasuna",
-      "tournament": "LALIGA 2026-27",
-      "match_id": "4247699",
-      "status": "UPCOMING",
-      "startTime": "06:30:00 PM 29-11-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247699_53004_VAL_OSN_FC-Web.png",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
       "category": "Cricket",
       "title": "Desert Vipers vs Gulf Giants",
       "tournament": "DP World ILT20 2026",
@@ -177,6 +153,25 @@
       "auto_streams": null
     },
     {
+      "category": "Football",
+      "title": "Swansea City A.F.C. vs Cardiff City",
+      "tournament": "EFL Championship 2026-27",
+      "match_id": "4250019",
+      "status": "UPCOMING",
+      "startTime": "05:30:00 PM 29-11-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250019_52993_SWA_CAR_fc-web.jpg",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
       "category": "Cricket",
       "title": "Muscat Shaheens  Women vs Danube Titans  Women",
       "tournament": "Oman Women's D20, 2026",
@@ -184,6 +179,25 @@
       "status": "UPCOMING",
       "startTime": "08:30:00 PM 29-11-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Football",
+      "title": "Valencia CF vs CA Osasuna",
+      "tournament": "LALIGA 2026-27",
+      "match_id": "4247699",
+      "status": "UPCOMING",
+      "startTime": "06:30:00 PM 29-11-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247699_53004_VAL_OSN_FC-Web.png",
       "language": null,
       "streams": {
         "primary": null,
